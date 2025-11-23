@@ -1,0 +1,7 @@
+[ 
+{ "id": 21, "desc": "El gravamen supera monto de crédito"   },
+{ "id": 30, "desc": "Busca otro tipo de crédito"            }, 
+{ "id": 13, "desc": "La propiedad no está en venta"         },  
+{ "id": 17, "desc": "Gastos elevados de escrituración"      },
+{ "id": 14, "desc": "Precio alto del crédito"               }
+]

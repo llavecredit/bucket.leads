@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width user-scalable=no initial-scale=1">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="msapplication-TileColor" content="#766df4">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="../css/skn.css">
+  <link rel="stylesheet" href="../css/bar.css">
+  <title>Finsus | LlaveCredit</title>
+</head>
+<body>
+  <main class="page-wrapper d-flex flex-column">
+    <section class="container d-flex justify-content-center align-items-center" style="flex: 1 0 auto;">
+      <div class="signin-form">
+        <div class="signin-form-inner">
+          <form id="form" class="needs-validation" novalidate>
+            <input type="hidden" id="section" value="lead-assign">
+            <div class="pb-2">
+              <h3 class="ms-3">Seguimiento de Lead</h3>
+              <label class="form-label">Selecciona el último estatus de seguimiento del lead:</label>
+            </div>
+            <div class="pb-2 visually-hidden">
+              <label class="form-label">Lead</label>
+              <input class="form-control" type="text" id="lead" placeholder="Lead" required>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Tipo de propiedad en venta</label>
+              <select class="form-select" id="propiedad" required>
+                <option value="">selecciona tipo de propiedad</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Valor aproximado de la propiedad</label>
+              <select class="form-select" id="valor" required>
+                <option value="">selecciona valor</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Ubicación de la propiedad</label>
+              <select class="form-select" id="estado" required>
+                <option value="">selecciona estado</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Nombre</label>
+              <input class="form-control" type="text" id="nombre" placeholder="Nombre" required>
+              <div class="invalid-feedback">Captura tu nombre</div>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Correo</label>
+              <input class="form-control" type="email" id="correo" placeholder="correo@dominio.com" required>
+              <div class="invalid-feedback">Captura tu correo electrónico</div>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Teléfono</label>
+              <input class="form-control" type="tel" id="telefono" data-format="mx" placeholder="(00) 0000 0000" size="10" required>
+              <div class="invalid-feedback">Captura tu teléfono de contacto</div>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Medio de contacto preferido</label>
+              <select class="form-select" id="medio" required>
+                <option value="">Selecciona medio de contacto</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Día de contacto preferido</label>
+              <select class="form-select" id="dia" required>
+                <option value="">Selecciona dia</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Horario de contacto preferido</label>
+              <select class="form-select" id="horario" required>
+                <option value="">Selecciona horario</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label">Asesor LlaveCredit</label>
+              <select class="form-select" id="asesor" required>
+                <option value="">Selecciona Asesor LlaveCredit</option>
+              </select>
+            </div>
+            <div class="pb-2">
+              <label class="form-label" id="status_label">Estatus</label>
+              <select class="form-select" id="status" required>
+                <option value="">Selecciona Status</option>
+              </select>
+            </div>
+            <div class="pb-2 visually-hidden" id="bysolicitud">
+              <div class="pb-2">
+                <label class="form-label">Solicitud</label>
+                <input class="form-control" type="text" id="solicitud" placeholder="Solicitud">
+                <div class="invalid-feedback">Captura Solicitud</div>
+              </div>
+              <div class="pb-2">
+                <label class="form-label">Propietario</label>
+                <input class="form-control" type="text" id="propietario" placeholder="Propietario">
+                <div class="invalid-feedback">Captura Nombre del Propietario</div>
+              </div>
+            </div>
+            <button class="btn btn-outline-primary btn-icon w-100 mt-3" type="submit" id="submit-0"><span class="fs-sm">Actualizar</span></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="fixed-top d-flex justify-content-center align-items-center mt-2" id="alert"></div>
+  <div class="fixed-buttom d-flex justify-content-center align-items-center mt-2 mb-0"><span id="app"></span>&nbsp<span id="ver"></span></div>
+  <div class="fixed-buttom d-flex justify-content-center align-items-center mt-0 mb-2 fs-xs"><span id="company"></span>&nbsp<span id="source"></span>&nbsp<span id="campaign"></span>&nbsp<span id="content"></span></div>
+  <script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll@15/dist/smooth-scroll.polyfills.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+  <script src="https://nosir.github.io/cleave.js/dist/cleave.min.js"></script>
+  <script src="https://nosir.github.io/cleave.js/dist/cleave-phone.i18n.js"></script>
+  <script src="../js/bar.js"></script>
+  <script src="../js/jsn.js"></script>
+  <script src="../js/skn.js"></script>
+  <script src="../js/idx.js"></script>
+</body>
+</html>

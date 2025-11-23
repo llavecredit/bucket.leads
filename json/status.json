@@ -1,0 +1,15 @@
+[
+  { "id": 10, "desc": "Descartado por valor de la propiedad"        },
+  { "id": 11, "desc": "Descartado por tipo de propiedad"            },
+  { "id": 12, "desc": "Descartado por estado vetado"                },
+  { "id": 13, "desc": "Descartado por datos erroneos de contacto"   },
+  { "id": 14, "desc": "Descartado durante el proceso"               },
+  { "id": 17, "desc": "Descartado por intentos de contacto"         },
+  { "id": 18, "desc": "Descartado por contacto duplicado"           },
+  { "id": 21, "desc": "Asignado"                                    },
+  { "id": 22, "desc": "Reenviado"                                   },
+  { "id": 30, "desc": "Contactado"                                  },
+  { "id": 40, "desc": "En Solicitud"                                },
+  { "id": 50, "desc": "En Firma"                                    },
+  { "id": 60, "desc": "Convertido"                                  }
+  ]

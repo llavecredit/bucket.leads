@@ -1,0 +1,9 @@
+[
+{ "id": "Lunes",     "desc": "Lunes"     },
+{ "id": "Martes",    "desc": "Martes"    },
+{ "id": "Miercoles", "desc": "Miércoles" },
+{ "id": "Jueves",    "desc": "Jueves"    },
+{ "id": "Viernes",   "desc": "Viernes"   },
+{ "id": "Sabado",    "desc": "Sábado"    },
+{ "id": "Domingo",   "desc": "Domingo"   }
+]

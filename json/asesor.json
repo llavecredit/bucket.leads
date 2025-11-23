@@ -1,0 +1,13 @@
+[
+  { "id": "adriana.villavicencio@llavecredit.com", "desc": "Adriana Villavicencio"   },
+  { "id": "carlos.gonzalez@llavecredit.com",       "desc": "Carlos González"         },
+  { "id": "guillermo.ortiz@llavecredit.com",       "desc": "Guillermo Ortiz"         },
+  { "id": "joseluis.rivera@llavecredit.com",       "desc": "José Luis Rivera"        },
+  { "id": "martin.mora@llavecredit.com",           "desc": "Martín Mora"             },
+  { "id": "omar.plata@llavecredit.com",            "desc": "Omar Plata"              },
+  { "id": "raul.rojas@llavecredit.com",            "desc": "Raúl Rojas"              },
+  { "id": "rebeca.zambrano@llavecredit.com",       "desc": "Rebeca Zambrano"         },
+  { "id": "roberto.gonzalez@llavecredit.com",      "desc": "Roberto González"        },
+  { "id": "rogelio.romero@llavecredit.com",        "desc": "Rogelio Romero"          },
+  { "id": "roberto.martinez@llavecredit.com",      "desc": "Roberto Martinez"        }
+]

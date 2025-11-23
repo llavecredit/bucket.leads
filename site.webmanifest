@@ -1,0 +1,7 @@
+{
+  "name": "LlaveCredit",
+  "short_name": "LlaveCredit",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

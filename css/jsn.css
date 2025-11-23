@@ -1,0 +1,77 @@
+.json {
+  font-size: 13px;
+}
+
+.json>.json_item {
+  display: block;
+}
+
+.json_item {
+  display: none;
+  margin-top: 6px;
+  padding-left: 20px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.json_item-collapsible {
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+
+.json_item-collapsible::before {
+  content: "+";
+  position: absolute;
+  left: 5px;
+}
+
+.json_item-collapsible::after {
+  background-color: lightgrey;
+  content: "";
+  height: 100%;
+  left: 9px;
+  position: absolute;
+  top: 26px;
+  width: 1px;
+}
+
+.json_item-collapsible:hover>.json_key, .json_item-collapsible:hover>.json_value {
+  text-decoration: underline;
+}
+
+.json_toggle {
+  display: none;
+}
+
+.json_toggle:checked~.json_item {
+  display: block;
+}
+
+.json_key {
+  font-weight: 600;
+  color: dark;
+  display: inline;
+}
+
+.json_key::after {
+  content: ": ";
+}
+
+.json_value {
+  display: inline;
+}
+
+.json_value-string {
+  color: dark;
+}
+
+.json_value-number {
+  color: dark;
+}
+
+.json_value-boolean {
+  color: dark;
+}

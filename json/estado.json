@@ -1,0 +1,22 @@
+[
+{ "pais": "mx", "id": "01", "desc": "Aguascalientes"         }, 
+{ "pais": "mx", "id": "04", "desc": "Campeche"               },
+{ "pais": "mx", "id": "09", "desc": "Ciudad de México"       },
+{ "pais": "mx", "id": "11", "desc": "Guanajuato"             },
+{ "pais": "mx", "id": "12", "desc": "Guerrero"               },
+{ "pais": "mx", "id": "14", "desc": "Jalisco"                },
+{ "pais": "mx", "id": "15", "desc": "Estado de México"       },
+{ "pais": "mx", "id": "16", "desc": "Michoacan"              },
+{ "pais": "mx", "id": "17", "desc": "Morelos"                },
+{ "pais": "mx", "id": "18", "desc": "Nayarit"                },
+{ "pais": "mx", "id": "19", "desc": "Nuevo León"             },
+{ "pais": "mx", "id": "20", "desc": "Oaxaca"                 },
+{ "pais": "mx", "id": "21", "desc": "Puebla"                 },
+{ "pais": "mx", "id": "22", "desc": "Querétaro"              },
+{ "pais": "mx", "id": "23", "desc": "Quintana Roo"           },
+{ "pais": "mx", "id": "24", "desc": "San Luis Potosí"        },
+{ "pais": "mx", "id": "29", "desc": "Tlaxcala"               },
+{ "pais": "mx", "id": "30", "desc": "Veracruz"               },
+{ "pais": "mx", "id": "31", "desc": "Yucatan"                }
+]
+    

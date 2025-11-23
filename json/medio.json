@@ -1,0 +1,5 @@
+[
+{ "id": "Whatsapp",            "desc": "Whatsapp"           },
+{ "id": "Llamada",             "desc": "Llamada Telefónica" },
+{ "id": "Correo",              "desc": "Correo Electrónico" }
+]

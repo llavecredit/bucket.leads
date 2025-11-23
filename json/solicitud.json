@@ -1,0 +1,8 @@
+[ 
+{ "id": "40", "desc": "Solicitud capturada"       },
+{ "id": "41", "desc": "Solicitud en Análisis"     }, 
+{ "id": "42", "desc": "Solicitud en Visita"       },  
+{ "id": "43", "desc": "Solicitud en comité"       },
+{ "id": "54", "desc": "Solicitud por firmar"      },
+{ "id": "60", "desc": "Lead convertido a cliente" }
+]
